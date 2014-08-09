@@ -1,3 +1,5 @@
+_For translation guidelines, please see [`README.md`](https://github.com/chiehmin/Xposed-NetworkSpeedIndicator/blob/master/README.md)_
+
 Network Speed Indicator
 =======================
 
