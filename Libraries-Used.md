@@ -1,5 +1,8 @@
 Kindly note that you should use API Level **19**. It is best if you use **ADT Eclipse** as it comes pre-installed with Android SDK Manager and required configurations.
 
+**Note:** The easiest way to download the entire project with all required libraries is to use the command: <br/>
+`git clone --recursive https://github.com/chiehmin/Xposed-NetworkSpeedIndicator.git`
+
 ### XposedLibrary
 **Version:** 54 <br/>
 **Download:** http://forum.xda-developers.com/xposed/xposed-api-changelog-developer-news-t2714067 <br/>
